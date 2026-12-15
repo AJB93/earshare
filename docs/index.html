@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Earshare for Mac</title>
+<meta name="description" content="Watch a movie together on one Mac, each with your own headphones and your own volume. Free for Apple silicon Macs.">
+<link rel="icon" href="images/icon.png">
+<link rel="canonical" href="https://ajb93.github.io/earshare/">
+<meta property="og:title" content="Earshare for Mac">
+<meta property="og:description" content="One Mac. Two pairs of headphones. The same movie.">
+<meta property="og:url" content="https://ajb93.github.io/earshare/">
+<meta property="og:image" content="https://ajb93.github.io/earshare/images/banner.png">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+/* Poster world: white paper, red ribbon, a strip of film-night faces. */
+:root{--paper:#fff;--ink:#161616;--soft:#55595a;--red:#d3132f;--teal:#12383f;--yellow:#ffc759;--line:#dfe3e1;color-scheme:light}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:18px/1.55 "Helvetica Neue",Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration-color:var(--red);text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--yellow);outline-offset:3px}
+.w{max-width:1120px;margin:0 auto;padding:0 24px}
+h1,h2{letter-spacing:-.05em;line-height:1;margin:0;text-wrap:balance}
+h1{font-size:clamp(72px,12vw,148px);color:var(--red)}
+h2{font-size:clamp(38px,5.4vw,64px);letter-spacing:-.04em}
+h3{margin:0;font-size:21px;letter-spacing:-.015em}
+p{margin:0}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(32px,5vw,72px);align-items:center;padding-top:56px;padding-bottom:56px}
+.lede{font-size:clamp(22px,2.4vw,28px);line-height:1.3;margin:22px 0 30px;max-width:24em}
+.btn{display:inline-block;background:var(--red);color:#fff;font-weight:700;font-size:19px;padding:16px 28px;border-radius:999px;text-decoration:none}
+.btn:hover{background:#a90d24}
+.req{margin-top:18px;font-size:16px;color:var(--soft)}.req strong{color:var(--ink)}
+.win{border-radius:20px;box-shadow:0 24px 70px rgba(18,56,63,.28),0 0 0 1px rgba(0,0,0,.06);width:400px;margin:auto}
+.strip{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;position:relative}
+.strip img{width:100%}
+.ribbon{height:26px;background:linear-gradient(#8e0a1c,#d3132f 18%,#f0405a 36%,#d3132f 58%,#b20d25 82%,#7d0817)}
+section.w{padding-top:clamp(72px,9vw,120px)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:24px clamp(32px,5vw,72px)}
+.text p+p{margin-top:1em}
+.sub{max-width:40em;margin:20px 0 32px;color:var(--soft);font-size:20px}
+table{width:100%;border-collapse:collapse}
+th,td{text-align:left;vertical-align:top;padding:18px 28px 18px 0;border-top:1px solid var(--line)}
+thead th,thead td{border:0;font-size:17px}thead th:last-child{color:var(--red)}
+tbody th{width:24%}td{width:38%;color:var(--soft)}td:last-child{color:var(--ink);padding-right:0}
+.small{margin-top:24px;max-width:42em;color:var(--soft);font-size:16px}
+.install{background:var(--teal);color:#f2f5ed;margin-top:clamp(72px,9vw,120px);padding:clamp(56px,7vw,96px) 0}
+ol{list-style:none;counter-reset:s;margin:40px 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:36px clamp(32px,5vw,72px)}
+ol li{counter-increment:s;display:grid;align-content:start;grid-template-columns:52px 1fr}
+ol li::before{content:counter(s);font-size:40px;font-weight:700;line-height:.8;color:var(--yellow);grid-row:span 2}
+ol p{margin-top:8px;color:#c6d6d3}ol strong{color:#fff}
+.install .btn{background:var(--yellow);color:var(--teal)}.install .btn:hover{background:#fff}
+ul{margin:0;padding-left:20px}li+li{margin-top:12px}ol li+li{margin-top:0}ul li::marker{color:var(--red)}
+.poster{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(32px,5vw,72px);align-items:center}
+.poster img{box-shadow:0 20px 60px rgba(0,0,0,.18)}
+.poster p{margin:20px 0 26px;font-size:20px;color:var(--soft)}
+footer{margin-top:clamp(72px,9vw,120px);border-top:1px solid var(--line);padding:28px 0 44px;font-size:16px;color:var(--soft)}
+footer .w{display:flex;flex-wrap:wrap;gap:10px 28px}
+@media(max-width:760px){
+.hero,.two,.poster,ol{grid-template-columns:1fr}.hero{padding-top:36px}
+.strip{grid-template-columns:repeat(3,1fr)}
+thead{display:none}table,tbody,tr,th,td{display:block}tbody th,td{width:auto;padding:0;border:0}
+tr{border-top:1px solid var(--line);padding:20px 0}td{margin-top:10px}
+td::before{content:attr(data-who);display:block;font-weight:700;font-size:15px;color:var(--soft)}td:last-child::before{color:var(--red)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<main>
+<div class="w hero">
+  <div>
+    <h1>earshare</h1>
+    <p class="lede">Watch a movie together on one Mac, each with your own headphones and your own volume.</p>
+    <a class="btn" href="https://github.com/AJB93/earshare/releases/latest/download/Earshare.dmg">Download for Mac</a>
+    <p class="req">Free and open source<br><strong>Apple silicon only</strong> (M1 or later), macOS 14 or later</p>
+  </div>
+  <img class="win" src="images/sharing.png" width="720" height="736" alt="Earshare sharing sound with Bose QC45 and WF-1000XM5 headphones, each with its own volume slider">
+</div>
+<div class="strip" aria-hidden="true"><img src="images/people/1.svg" alt=""><img src="images/people/2.svg" alt=""><img src="images/people/4.svg" alt=""><img src="images/people/7.svg" alt=""><img src="images/people/8.svg" alt=""><img src="images/people/9.svg" alt=""></div>
+<div class="ribbon"></div>
+
+<section class="w two">
+  <h2>No more sharing earbuds</h2>
+  <div class="text">
+    <p>A Mac normally plays sound to one pair of headphones. Earshare plays it to two or more at the same time.</p>
+    <p>Mix brands however you like: Bose, Sony, AirPods, or anything else that pairs with your Mac. It works with whatever you’re watching, because it changes where your Mac’s sound goes and leaves the player alone.</p>
+    <p>There’s no account and no tracking. Earshare never goes online.</p>
+  </div>
+</section>
+
+<section class="w">
+  <h2>Doesn’t my Mac do this already?</h2>
+  <p class="sub">Sort of. The tool is there, but it was made for audio engineers. Earshare uses the same Apple sound system underneath and does the fiddly parts for you.</p>
+  <table>
+    <thead><tr><td></td><th scope="col">macOS on its own</th><th scope="col">Earshare</th></tr></thead>
+    <tbody>
+    <tr><th scope="row">Setting it up</th><td data-who="macOS on its own">Open Audio MIDI Setup, create a Multi-Output Device, tick each output, choose a primary device, turn on drift correction, then pick the new device as your sound output.</td><td data-who="Earshare">Tick who’s listening and press Share sound.</td></tr>
+    <tr><th scope="row">Headphones that aren’t connected yet</th><td data-who="macOS on its own">Connect each pair yourself first.</td><td data-who="Earshare">Connects them for you, as long as they’ve been paired with your Mac before.</td></tr>
+    <tr><th scope="row">Volume</th><td data-who="macOS on its own">Adjust one device at a time in Audio MIDI Setup.</td><td data-who="Earshare">A slider for each person, side by side in one window or the menu bar.</td></tr>
+    <tr><th scope="row">Someone’s headphones drop out</th><td data-who="macOS on its own">macOS pauses the movie for everyone.</td><td data-who="Earshare">Presses play again about a second later for whoever’s still listening.</td></tr>
+    <tr><th scope="row">When the movie’s over</th><td data-who="macOS on its own">Switch your sound output back yourself.</td><td data-who="Earshare">Stop or quit, and your previous output comes back.</td></tr>
+    </tbody>
+  </table>
+  <p class="small">You may know <a href="https://support.apple.com/guide/airpods/share-audio-on-iphone-or-ipad-dev3786f35c8/web">Share Audio</a> from the iPhone, iPad or Apple TV 4K. That’s made for AirPods and some Beats headphones. Earshare is for your Mac, with any brand.</p>
+</section>
+
+<div class="install" id="install"><div class="w">
+  <h2>Install it</h2>
+  <ol>
+    <li><h3>Drag it to Applications</h3><p>Open <strong>Earshare.dmg</strong> and drag Earshare onto the Applications folder.</p></li>
+    <li><h3>Let your Mac open it</h3><p>Apple hasn’t checked this app (it isn’t notarised), so your Mac blocks it the first time. Open Earshare, close the warning, then go to <strong>System Settings › Privacy &amp; Security</strong>, scroll down and click <strong>Open Anyway</strong>. You only do this once.</p></li>
+    <li><h3>Allow Bluetooth</h3><p>Say yes when Earshare asks. That’s how it finds and connects your headphones.</p></li>
+    <li><h3>Press play</h3><p>Tick who’s listening, press <strong>Share sound</strong> and start the movie.</p></li>
+  </ol>
+  <a class="btn" href="https://github.com/AJB93/earshare/releases/latest/download/Earshare.dmg">Download for Mac</a>
+</div></div>
+
+<section class="w two">
+  <h2>Good to know</h2>
+  <ul>
+    <li><strong>Intel Macs aren’t supported.</strong> To check yours, choose Apple menu › About This Mac and look for a chip starting with M.</li>
+    <li><strong>The volume keys don’t work while you’re sharing.</strong> That’s a macOS limit. Use the sliders in Earshare.</li>
+    <li><strong>Pair headphones with your Mac first</strong> if they’ve only ever been used with a phone.</li>
+    <li><strong>It’s been tested with two Bluetooth pairs at once,</strong> on macOS 26. You can tick more, but how many play smoothly depends on your Mac’s Bluetooth. Pressing play again after a dropout has been tested in Safari.</li>
+  </ul>
+</section>
+
+<section class="w poster">
+  <a href="images/christmas-poster.png"><img src="images/christmas-poster.png" width="1600" height="2400" loading="lazy" alt="Earshare Christmas poster: a gift-wrapped grid of illustrated people wearing headphones around the Earshare app"></a>
+  <div><h2>Know someone who needs this for Christmas?</h2><p>Send them the poster. It’s free, like the app.</p><a class="btn" href="images/christmas-poster.png" download>Download the poster</a></div>
+</section>
+</main>
+<footer><div class="w"><span>Made by Adam Broadbent</span><a href="https://github.com/AJB93/earshare">Source on GitHub</a><a href="https://github.com/AJB93/earshare/issues">Report a problem</a><span>Not affiliated with Apple, Bose or Sony.</span></div></footer>
+</body>
+</html>

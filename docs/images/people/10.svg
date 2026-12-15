@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300"><rect width="300" height="300" fill="#ffc759"/><g transform="translate(150 138) scale(1.14)"><clipPath id="c13"><path d="M-104 210C-108 110 -84 80 -30 70H30C84 80 108 110 104 210Z"/></clipPath>
+ <g transform="rotate(0)"></g>
+ <path d="M-104 210C-108 110 -84 80 -30 70H30C84 80 108 110 104 210Z" fill="#0f5d4a"/><g clip-path="url(#c13)"><path d="M0 142c-34 -22 -26 -46 -12 -46q9 0 12 9q3 -9 12 -9c14 0 22 24 -12 46Z" fill="#d3132f"/><path d="M40 60C90 90 70 160 80 220H120V60Z" fill="rgba(60,20,10,.16)"/></g>
+ <path d="M-20 34H20V72Q0 92 -20 72Z" fill="#f3c9a6"/><path d="M-20 44Q0 66 20 44V58Q0 76 -20 58Z" fill="rgba(60,20,10,.16)"/><path d="M-32 70Q0 102 32 70" fill="none" stroke="#d3132f" stroke-width="9" stroke-linecap="round"/>
+ <g transform="rotate(0)"><path d="M-44 -8C-44 -62 44 -62 44 -8C44 34 24 54 0 54S-44 34 -44 -8Z" fill="#f3c9a6"/>
+ <path d="M18 -48C42 -40 44 -20 44 -8C44 34 24 54 0 54C28 40 34 0 18 -48Z" fill="rgba(60,20,10,.16)" opacity=".6"/>
+ <circle cx="-27" cy="17" r="9" fill="#e8604c" opacity=".32"/><circle cx="27" cy="17" r="9" fill="#e8604c" opacity=".32"/>
+ <path d="M-24 5q7 -9 14 0M10 5q7 -9 14 0" class="l"/><path d="M-25 -11q8 -5 15 -1M10 -12q8 -4 15 1" stroke="#a39d94" stroke-width="3.500" fill="none" stroke-linecap="round"/><path d="M0 6q5 8 -2 10" stroke="rgba(60,20,10,.16)" stroke-width="3.500" fill="none" stroke-linecap="round" opacity="2"/>
+ <path d="M-44 6C-42 54 -22 68 0 68S42 54 44 6C36 22 24 16 0 16S-36 22 -44 6Z" fill="#e6e2db"/><path d="M-13 25q13 13 26 0" class="l"/>
+ <path d="M-44 -8C-44 -74 44 -74 44 -8C40 -34 -40 -34 -44 -8Z" fill="#f3c9a6"/><path d="M-45 4Q-48 -16 -42 -24L-40 4ZM45 4Q48 -16 42 -24L40 4Z" fill="#cfcac2"/><g fill="rgba(255,255,255,.18)" stroke="#2a2a2a" stroke-width="3.500"><circle cx="-17" cy="2" r="13"/><circle cx="17" cy="2" r="13"/><path d="M-4 2h8"/></g>
+ 
+ <path d="M-50 2C-60 -82 60 -82 50 2" fill="none" stroke="#23262d" stroke-width="10" stroke-linecap="round"/><path d="M-40 -46C-18 -68 18 -68 40 -46" fill="none" stroke="rgba(255,255,255,.35)" stroke-width="3" stroke-linecap="round"/>
+ <rect x="-65" y="-16" width="24" height="48" rx="12" fill="#23262d"/><rect x="41" y="-16" width="24" height="48" rx="12" fill="#23262d"/><rect x="-61" y="-9" width="5" height="32" rx="2.500" fill="rgba(255,255,255,.35)"/></g></g><style>.l{stroke:#22140e;stroke-width:3.600;fill:none;stroke-linecap:round}</style></svg>

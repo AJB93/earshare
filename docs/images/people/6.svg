@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300"><rect width="300" height="300" fill="#f0a3a0"/><g transform="translate(150 112) scale(1.02)"><clipPath id="c8"><path d="M-104 210C-108 110 -84 80 -30 70H30C84 80 108 110 104 210Z"/></clipPath>
+ <g transform="rotate(3)"><path d="M-56 -6C-62 -74 62 -74 56 -6C60 40 64 70 52 92L-52 92C-64 70 -60 40 -56 -6Z" fill="#20130e"/></g>
+ <path d="M-104 210C-108 110 -84 80 -30 70H30C84 80 108 110 104 210Z" fill="#f7f5ef"/><g clip-path="url(#c8)"><path d="M40 60C90 90 70 160 80 220H120V60Z" fill="rgba(60,20,10,.16)"/></g>
+ <path d="M-20 34H20V72Q0 92 -20 72Z" fill="#a86d45"/><path d="M-20 44Q0 66 20 44V58Q0 76 -20 58Z" fill="rgba(60,20,10,.16)"/><path d="M-32 70Q0 102 32 70" fill="none" stroke="#e2dccd" stroke-width="9" stroke-linecap="round"/>
+ <g transform="rotate(3)"><path d="M-44 -8C-44 -62 44 -62 44 -8C44 34 24 54 0 54S-44 34 -44 -8Z" fill="#a86d45"/>
+ <path d="M18 -48C42 -40 44 -20 44 -8C44 34 24 54 0 54C28 40 34 0 18 -48Z" fill="rgba(60,20,10,.16)" opacity=".6"/>
+ <circle cx="-27" cy="17" r="9" fill="#e8604c" opacity=".32"/><circle cx="27" cy="17" r="9" fill="#e8604c" opacity=".32"/>
+ <path d="M-24 5q7 -9 14 0M10 5q7 -9 14 0" class="l"/><path d="M-25 -11q8 -5 15 -1M10 -12q8 -4 15 1" stroke="#20130e" stroke-width="3.500" fill="none" stroke-linecap="round"/><path d="M0 6q5 8 -2 10" stroke="rgba(60,20,10,.16)" stroke-width="3.500" fill="none" stroke-linecap="round" opacity="2"/>
+ <path d="M-17 23h34q-3 20 -17 20t-17 -20Z" fill="#7a1f23"/><path d="M-15 23h30l-1.500 6h-27Z" fill="#fff"/>
+ <path d="M-46 4C-54 -66 54 -66 46 4C40 -20 22 -36 4 -42C-12 -30 -38 -24 -46 4Z" fill="#20130e"/>
+ 
+ <path d="M-50 2C-60 -82 60 -82 50 2" fill="none" stroke="#f7f5ef" stroke-width="10" stroke-linecap="round"/><path d="M-40 -46C-18 -68 18 -68 40 -46" fill="none" stroke="rgba(255,255,255,.35)" stroke-width="3" stroke-linecap="round"/>
+ <rect x="-65" y="-16" width="24" height="48" rx="12" fill="#f7f5ef"/><rect x="41" y="-16" width="24" height="48" rx="12" fill="#f7f5ef"/><rect x="-61" y="-9" width="5" height="32" rx="2.500" fill="rgba(255,255,255,.35)"/></g></g><g transform="rotate(-3 150 238)"><rect x="42" y="188" width="216" height="126" fill="#fff" stroke="#ddd" stroke-width="2"/><text x="150" y="222" text-anchor="middle" font-family="Bradley Hand,Marker Felt" font-weight="700" font-size="31" fill="#1a1a1a"><tspan x="150" dy="0">To me, you</tspan><tspan x="150" dy="35">are in sync.</tspan></text><rect x="25" y="237" width="34" height="27" rx="13" fill="#a86d45"/><rect x="241" y="237" width="34" height="27" rx="13" fill="#a86d45"/></g><style>.l{stroke:#22140e;stroke-width:3.600;fill:none;stroke-linecap:round}</style></svg>
