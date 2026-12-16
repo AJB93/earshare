@@ -13,7 +13,7 @@
 <meta property="og:image" content="https://ajb93.github.io/earshare/images/banner.png">
 <meta name="twitter:card" content="summary_large_image">
 <style>
-/* Poster world: white paper, red ribbon, a strip of film-night faces. */
+/* White paper, red ribbon, a strip of film-night faces. */
 :root{--paper:#fff;--ink:#161616;--soft:#55595a;--red:#d3132f;--teal:#12383f;--yellow:#ffc759;--line:#dfe3e1;color-scheme:light}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -52,13 +52,10 @@ ol li::before{content:counter(s);font-size:40px;font-weight:700;line-height:.8;c
 ol p{margin-top:8px;color:#c6d6d3}ol strong{color:#fff}
 .install .btn{background:var(--yellow);color:var(--teal)}.install .btn:hover{background:#fff}
 ul{margin:0;padding-left:20px}li+li{margin-top:12px}ol li+li{margin-top:0}ul li::marker{color:var(--red)}
-.poster{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(32px,5vw,72px);align-items:center}
-.poster img{box-shadow:0 20px 60px rgba(0,0,0,.18)}
-.poster p{margin:20px 0 26px;font-size:20px;color:var(--soft)}
 footer{margin-top:clamp(72px,9vw,120px);border-top:1px solid var(--line);padding:28px 0 44px;font-size:16px;color:var(--soft)}
 footer .w{display:flex;flex-wrap:wrap;gap:10px 28px}
 @media(max-width:760px){
-.hero,.two,.poster,ol{grid-template-columns:1fr}.hero{padding-top:36px}
+.hero,.two,ol{grid-template-columns:1fr}.hero{padding-top:36px}
 .strip{grid-template-columns:repeat(3,1fr)}
 thead{display:none}table,tbody,tr,th,td{display:block}tbody th,td{width:auto;padding:0;border:0}
 tr{border-top:1px solid var(--line);padding:20px 0}td{margin-top:10px}
@@ -126,10 +123,6 @@ td::before{content:attr(data-who);display:block;font-weight:700;font-size:15px;c
   </ul>
 </section>
 
-<section class="w poster">
-  <a href="images/christmas-poster.png"><img src="images/christmas-poster.png" width="1600" height="2400" loading="lazy" alt="Earshare Christmas poster: a gift-wrapped grid of illustrated people wearing headphones around the Earshare app"></a>
-  <div><h2>Know someone who needs this for Christmas?</h2><p>Send them the poster. It’s free, like the app.</p><a class="btn" href="images/christmas-poster.png" download>Download the poster</a></div>
-</section>
 </main>
 <footer><div class="w"><span>Made by Adam Broadbent</span><a href="https://github.com/AJB93/earshare">Source on GitHub</a><a href="https://github.com/AJB93/earshare/issues">Report a problem</a><span>Not affiliated with Apple, Bose or Sony.</span></div></footer>
 </body>

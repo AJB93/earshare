@@ -1,4 +1,4 @@
-// The illustrated characters used on the poster, banner and web page. T holds one SVG per tile.
+// The illustrated characters used on the banner and web page. T holds one SVG per tile.
 let uid=0;
 // One bust, drawn around (0,0) = centre of the face. Face is ~84 wide, 104 tall.
 function person(o){o={skin:'#f2c6a0',hair:'#3b2418',style:'short',top:'#c8102e',trim:'#fff',pat:'fair',cans:'#222',eyes:'open',mouth:'smile',x:150,y:140,s:1,r:0,...o};

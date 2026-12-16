@@ -105,10 +105,6 @@ cd earshare
 
 </details>
 
-## Merry Christmas 🎁
-
-<p align="center"><a href="docs/images/christmas-poster.png"><img src="docs/images/christmas-poster.png" width="520" alt="Earshare Christmas poster: a gift-wrapped grid of illustrated people wearing headphones around the Earshare app"></a></p>
-
 <p align="center">If Earshare saves your film night, give it a ⭐ so other people can find it.</p>
 
 ## Licence
